@@ -1,4 +1,6 @@
 Welcome to the TalentSol---Applicant-Tracking-System-Application wiki!
+![TalentSol_Landing Page](https://github.com/user-attachments/assets/ee04d570-7145-4a77-9822-e3228766c757)
+![TalentSol_LogIn Page](https://github.com/user-attachments/assets/4a88119d-b7b8-4304-a1d5-c52b8ce092ce)
 ![TalentSol_DocumentManagement](https://github.com/user-attachments/assets/d6cbcc11-b72c-47f6-be82-dd96ad03e32c)
 ![TalentSol_Messages](https://github.com/user-attachments/assets/78b17ad3-a1ce-4c47-b5d6-78e84cef7961)
 ![TalentSol_Analytics_MLReports](https://github.com/user-attachments/assets/c8e5bac0-36b8-4573-98ac-6fa687048495)
@@ -11,5 +13,5 @@ Welcome to the TalentSol---Applicant-Tracking-System-Application wiki!
 ![TalentSol_JobPostings](https://github.com/user-attachments/assets/6d6a6bf5-ae10-414b-b49f-0fecfb09d9bd)
 ![TalentSol_CandidatePipeline](https://github.com/user-attachments/assets/e728de23-322d-49e6-bbf6-63b54d84e5e2)
 ![TalentSol_Dashboard](https://github.com/user-attachments/assets/08459cd3-7742-4f91-ba4d-19055ea50130)
-![TalentSol_LogIn Page](https://github.com/user-attachments/assets/4a88119d-b7b8-4304-a1d5-c52b8ce092ce)
-![TalentSol_Landing Page](https://github.com/user-attachments/assets/ee04d570-7145-4a77-9822-e3228766c757)
+
+
