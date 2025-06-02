@@ -11,6 +11,7 @@ Welcome to the TalentSol---Applicant-Tracking-System-Application wiki!
 
 See FULL LINK for Video Walkthrough of Dashboard Page here: https://www.loom.com/share/5ae1040c78104e6898c3dbc9c91359da?sid=e4cfe973-6181-4143-b01c-a8eaf854a074
 
+
 **Candidate Pipeline**
 ![TalentSol_ATS_CandidatePipeline](https://github.com/youshen-lim/TalentSol---Applicant-Tracking-System-Application/blob/master/screenshots/candidate-pipeline.png)
 
