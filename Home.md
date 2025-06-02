@@ -1,7 +1,7 @@
 Welcome to the TalentSol---Applicant-Tracking-System-Application wiki!
 
 **Landing Page**
-![TalentSol_Landing Page](https://github.com/user-attachments/assets/ee04d570-7145-4a77-9822-e3228766c757)
+![TalentSol Landing Page](https://github.com/youshen-lim/TalentSol---Applicant-Tracking-System-Application/blob/master/screenshots/landing-page.png)
 
 **Login Page**
 ![TalentSol_LogIn Page](https://github.com/user-attachments/assets/4a88119d-b7b8-4304-a1d5-c52b8ce092ce)
