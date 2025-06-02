@@ -1,18 +1,20 @@
 Welcome to the TalentSol---Applicant-Tracking-System-Application wiki!
 
 **Landing Page**
-![TalentSol Landing Page](https://github.com/youshen-lim/TalentSol---Applicant-Tracking-System-Application/blob/master/screenshots/landing-page.png)
+![TalentSol_ATS_LandingPage](https://github.com/youshen-lim/TalentSol---Applicant-Tracking-System-Application/blob/master/screenshots/landing-page.png)
 
 **Login Page**
-![TalentSol_LogIn Page](https://github.com/user-attachments/assets/4a88119d-b7b8-4304-a1d5-c52b8ce092ce)
+![TalentSol_LogInPage](https://github.com/user-attachments/assets/4a88119d-b7b8-4304-a1d5-c52b8ce092ce)
 
 **Dashboard**
-![TalentSol_Dashboard](https://github.com/user-attachments/assets/08459cd3-7742-4f91-ba4d-19055ea50130)
+![TalentSol_ATS_Dashboard](https://github.com/youshen-lim/TalentSol---Applicant-Tracking-System-Application/blob/master/screenshots/dashboard.png)
 
 See FULL LINK for Video Walkthrough of Dashboard Page here: https://www.loom.com/share/5ae1040c78104e6898c3dbc9c91359da?sid=e4cfe973-6181-4143-b01c-a8eaf854a074
 
 **Candidate Pipeline**
-![TalentSol_CandidatePipeline](https://github.com/user-attachments/assets/e728de23-322d-49e6-bbf6-63b54d84e5e2)
+![TalentSol_ATS_CandidatePipeline](https://github.com/youshen-lim/TalentSol---Applicant-Tracking-System-Application/blob/master/screenshots/candidate-pipeline.png)
+
+![TalentSol_ATS_CandidatePipeline_Filtered](https://github.com/youshen-lim/TalentSol---Applicant-Tracking-System-Application/blob/master/screenshots/candidate-pipeline_filtered.png)
 
 **Job Postings**
 ![TalentSol_JobPostings](https://github.com/user-attachments/assets/6d6a6bf5-ae10-414b-b49f-0fecfb09d9bd)
